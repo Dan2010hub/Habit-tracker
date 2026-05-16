@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oganihu Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 class="app-title">Oganihu Habit Tracker</h1>
+      <button id="themeToggle" class="theme-btn">Dark</button>
+    </div>
+
+    <div class="card stats">
+      <span id="currentDate"></span>
+      <div class="tracker">
+        <span id="completed">0</span> / <span id="total">0</span> completed today
+      </div>
+    </div>
+
+    <div class="card tasks">
+      <div class="add-task">
+        <input type="text" id="taskInput" placeholder="Add a task...">
+        <button id="addBtn">Add</button>
+      </div>
+      <ul class="task-list" id="taskList"></ul>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+
+</html>
