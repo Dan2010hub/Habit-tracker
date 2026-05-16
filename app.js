@@ -6,6 +6,9 @@ const addBtn = document.getElementById('addBtn');
 const taskList = document.getElementById('taskList');
 const themeToggle = document.getElementById('themeToggle');
 
+// creating of streak
+
+
 const today = new Date();
 dateEl.textContent = today.toLocaleDateString('en-US', {
   weekday: 'short',
