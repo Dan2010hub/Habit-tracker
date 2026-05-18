@@ -255,6 +255,219 @@ body.dark {
 
   flex-shrink: 0;
 }
+.task-extra {
+  margin-top: 18px;
+}
+
+/* ===== TIMER SECTION ===== */
+
+.timer-section {
+  background-color: var(--bg-input);
+
+  border: 1px solid var(--bg-input-border);
+
+  border-radius: 12px;
+
+  padding: 16px;
+
+  margin-bottom: 16px;
+}
+
+.timer-section h3 {
+  font-size: 16px;
+
+  color: var(--text-primary);
+
+  margin-bottom: 12px;
+}
+
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+#time {
+  font-size: 24px;
+  font-weight: 700;
+
+  color: var(--accent);
+
+  min-width: 90px;
+}
+
+.timer button {
+  padding: 10px 14px;
+
+  border: none;
+  border-radius: 8px;
+
+  background-color: var(--accent);
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.timer button:hover {
+  background-color: var(--accent-hover);
+
+  transform: translateY(-1px);
+}
+
+.timer button:active {
+  transform: scale(0.96);
+}
+
+/* ===== LEARNING SECTION ===== */
+
+.learning-section {
+  background-color: var(--bg-input);
+
+  border: 1px solid var(--bg-input-border);
+
+  border-radius: 12px;
+
+  padding: 16px;
+}
+
+.learning-section h3 {
+  font-size: 16px;
+
+  color: var(--text-primary);
+
+  margin-bottom: 12px;
+}
+
+#learningNote {
+  width: 100%;
+
+  min-height: 120px;
+
+  padding: 12px;
+
+  border-radius: 10px;
+  border: 1px solid var(--bg-input-border);
+
+  background-color: var(--bg-card);
+
+  color: var(--text-primary);
+
+  outline: none;
+
+  resize: vertical;
+
+  font-size: 15px;
+
+  transition: all 0.2s ease;
+}
+
+#learningNote::placeholder {
+  color: var(--text-muted);
+}
+
+#learningNote:focus {
+  border-color: var(--accent);
+
+  box-shadow: 0px 0px 0px 2px rgba(79, 70, 229, 0.3);
+}
+
+.task-card {
+  background-color: var(--bg-input);
+
+  padding: 14px;
+
+  border-radius: 12px;
+
+  margin-bottom: 14px;
+}
+
+/* ===== TASK HEADER ===== */
+
+.task-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 14px;
+}
+
+.task-text {
+  flex: 1;
+
+  font-size: 15px;
+
+  word-break: break-word;
+}
+
+/* ===== TIMER ===== */
+
+.task-timer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 14px;
+}
+
+.time {
+  font-size: 20px;
+  font-weight: 700;
+
+  color: var(--accent);
+
+  min-width: 80px;
+}
+
+.task-timer button {
+  padding: 8px 12px;
+
+  border: none;
+  border-radius: 8px;
+
+  background-color: var(--accent);
+
+  color: white;
+
+  cursor: pointer;
+
+  font-weight: 600;
+}
+
+/* ===== NOTE ===== */
+
+.task-note {
+  width: 100%;
+
+  min-height: 100px;
+
+  padding: 12px;
+
+  border-radius: 10px;
+  border: 1px solid var(--bg-input-border);
+
+  background-color: var(--bg-card);
+
+  color: var(--text-primary);
+
+  resize: vertical;
+
+  outline: none;
+}
+
+.task-note:focus {
+  border-color: var(--accent);
+
+  box-shadow: 0px 0px 0px 2px rgba(79,70,229,0.3);
+}
 
 .task.completed span {
   text-decoration: line-through;
